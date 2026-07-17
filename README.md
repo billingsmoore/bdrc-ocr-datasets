@@ -1,10 +1,10 @@
 # bdrc-ocr-datasets
 
 Notebooks and dataset cards for Tibetan OCR line-to-text datasets curated by the Buddhist Digital
-Resource Center (BDRC), published to the Hugging Face Hub under the `openpecha/` and `BDRC/` orgs.
-
-Each notebook builds and pushes its dataset to the Hub; the accompanying `DatasetCard.md` is the
-dataset card describing its structure, source, and intended use.
+Resource Center (BDRC), built to support training and evaluation of Tibetan OCR models across
+handwritten, woodblock-print, and modern-print material. Each notebook assembles line-image/text
+pairs and pushes the resulting dataset to the Hugging Face Hub; the accompanying `DatasetCard.md` in
+each folder documents that dataset's structure, source, and intended use.
 
 - `Betsug/` — [openpecha/OCR-Betsug](https://huggingface.co/datasets/openpecha/OCR-Betsug), Betsug (Ume) script manuscript OCR
 - `Drutsa/` — [openpecha/OCR-Drutsa](https://huggingface.co/datasets/openpecha/OCR-Drutsa), Drutsa script manuscript OCR
